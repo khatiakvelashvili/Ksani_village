@@ -1,0 +1,1 @@
+var json_parki_shp_9 = {"type":"FeatureCollection","name":"parki_shp_9","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","id":null,"Name":"qsnis parki","X":465430.0,"Y":4635094.0},"geometry":{"type":"Point","coordinates":[44.583449209298742,41.867001993119338]}}]}

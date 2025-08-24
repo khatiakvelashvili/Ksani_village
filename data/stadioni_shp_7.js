@@ -1,0 +1,1 @@
+var json_stadioni_shp_7 = {"type":"FeatureCollection","name":"stadioni_shp_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","id":null,"Name":"qsnis stadioni","X":465377.0,"Y":4635110.0},"geometry":{"type":"Point","coordinates":[44.58280015666012,41.867150659931063]}}]}
